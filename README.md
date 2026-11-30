@@ -1,13 +1,3 @@
-Q1
-Python : 3.14.5
-numpy : 2.4.5
-pandas : 3.0.5
-matplotlib: 3.11.1
-
-Q2
-83ff352 (HEAD -> main) Added a new print statement
-523e5aa (HEAD -> main) Removed version prints
-c1b7fd3 (HEAD -> main) Modified the print statment
 
 Q6
 Index(['V_GS (V)', 'V_DS (V)', 'I_D (mA)'], dtype='str')
