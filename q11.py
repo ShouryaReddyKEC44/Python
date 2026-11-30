@@ -10,11 +10,11 @@ plt.figure(figsize=(8, 5))
 
 for v_gs, group in df.groupby('T (C)'):
     plt.plot(
-    group['V (V)'], # x data
-    group['I (mA)'], # y data
-    marker='o', # a dot at every measured point
-    linewidth=2, # thicker line
-    label=f'$T$ = {v_gs} C ' # legend entry; {{ }} escapes a brace
+    group['V (V)'],
+    group['I (mA)'],
+    marker='o',
+    linewidth=2,
+    label=f'$T$ = {v_gs} C '
  )
 
 

@@ -30,10 +30,10 @@ plt.figure(figsize=(8, 5))
 
 for v_gs, group in df.groupby('V_GS'):
     plt.plot(
-    group['V_DS'], # x data
-    group['I_D'], # y data
-    linewidth=2, # thicker line
-    label=f'V_GST$ = {v_gs} V' # legend entry; {{ }} escapes a brace
+    group['V_DS'],
+    group['I_D'],
+    linewidth=2,
+    label=f'V_GST$ = {v_gs} V'
  )
 
 
